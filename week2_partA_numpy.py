@@ -1,7 +1,5 @@
 #Task 1
 import numpy as np
-import sensor
-
 a = np.array([2, 3, 4])
 print(a)
 print(a.dtype)
@@ -15,16 +13,6 @@ print(b.dtype)
 c = np.array([[1, 2], [3, 4]], dtype=complex)
 print(c)
 
-#ndarray
-#ndarray stands for N-dimensional array.It is the main data structure in NumPy
-# used to store multiple values of the same data type in rows and columns.
-
-#shape - Shape in NumPy tells us the number of rows and columns in an array.
-#We use .shape to check the dimensions of an array.
-
-#dtype- dtype in NumPy tells us the data type of the elements stored in an array.
-#We use .dtype to check the data type.
-
 #Task 3
 zeros = np.zeros((3, 4))
 print(zeros)
@@ -32,11 +20,6 @@ ones = np.ones((2, 3), dtype=np.int16)
 print(ones)
 empty = np.empty((2, 3))
 print(empty)
-
-#Why is empty() dangerous?
-#np.empty() is dangerous because it creates an array with uninitialized values. It may contain random or leftover memory
-# values instead of zeros.
-#In simple words: Never assume np.empty() contains zeros or meaningful values.
 
 #Task 4
 arrange = np.arange(10, 30, 5)
@@ -137,12 +120,12 @@ print(np.hstack((a, a)))
 print(np.hsplit(a, 2))
 
 
-Sensor case studyPY
+#Sensor case studyPY
 
 
 # ---------- Mini case study: sensor data ----------
 # Assumption: each ROW is one sensor, each COLUMN is one reading.
-sensor = np.array([S
+sensor = np.array([
     [21.5, 22.1, 21.9],
     [20.9, 21.3, 21.0],
     [22.4, 22.8, 23.0],
