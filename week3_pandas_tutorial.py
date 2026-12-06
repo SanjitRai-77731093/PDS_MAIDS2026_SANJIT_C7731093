@@ -31,6 +31,8 @@ print(df.query("day == 'Sun' and total_bill > 20"))
 #Find all Dinner records where total_bill > 25
 dinner = df[(df['time'] == 'Dinner') & (df['total_bill'] > 25)]
 print(dinner)
+# Count how many rows match
+print(len(dinner))
 
 #Part 5 – Summary & Group Insights
 print(df.describe())
