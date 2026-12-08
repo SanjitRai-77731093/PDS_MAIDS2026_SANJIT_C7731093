@@ -154,7 +154,7 @@ Place `Financial_Transactions.csv` in the project directory.
 
 ### 5. Run the Project
 
-Open the Python notebook in Jupyter Notebook or Google Colab and execute the cells.
+Open the Python code in PyCharm execute the cells.
 
 ## Project Structure
 
@@ -162,7 +162,7 @@ Open the Python notebook in Jupyter Notebook or Google Colab and execute the cel
 Mobile-Money-Fraud-Detection/
 |
 |-- Financial_Transactions.csv
-|-- fraud_detection.ipynb
+|-- fraud_detection.py
 |-- README.md
 |-- requirements.txt
 ```
