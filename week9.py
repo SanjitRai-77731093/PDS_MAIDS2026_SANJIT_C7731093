@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn import model_selection
 from sklearn.linear_model import LogisticRegression
 import pickle
-dataframe = pd.read_csv('Tutorial data diabetes.csv')
+dataframe = pd.read_csv('data/Tutorial data diabetes.csv')
 array = dataframe.values
 X = array[:,0:8]
 Y = array[:,8]
