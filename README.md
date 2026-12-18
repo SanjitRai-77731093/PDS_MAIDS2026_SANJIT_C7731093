@@ -159,7 +159,7 @@ Open the Python code in PyCharm execute the cells.
 ## Project Structure
 
 ```text
-Mobile-Money-Fraud-Detection/
+Project/
 |
 |-- Financial_Transactions.csv
 |-- fraud_detection.py
