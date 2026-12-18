@@ -3,6 +3,8 @@ from numpy import random
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+import ssl
+ssl._create_default_https_context = ssl._create_unverified_context
 import seaborn as sns
 from pandas._libs import pandas_datetime
 
@@ -222,7 +224,7 @@ graph()
 axes3 = plt.subplot2grid(
     (7, 1), (4, 0), rowspan=2, colspan=1
 )
-graph()"git "
+graph()
 # importing packages
 # loading dataset
 data = sns.load_dataset("iris")
@@ -257,6 +259,6 @@ plt.show()
 # loading dataset
 data = sns.load_dataset("tips")
 # correlation between the different parameters
-tc = data.corr()
+tc = data.corr(numeric_only=True)
 sns.heatmap(tc)
 plt.show()
