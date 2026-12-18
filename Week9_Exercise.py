@@ -23,7 +23,6 @@ features = [
     "PT08.S5(O3)",
     "T", "RH", "AH"
 ]
-
 target = "CO(GT)"
 
 data[features + [target]] = data[features + [target]].replace(-200, np.nan)
