@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="68bc70e6-2b21-4b01-9d97-c90e121cf80a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Project" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0267191672427238" />
+      <entry key="MS500" value="1.7492546601969332" />
+      <entry key="S2" value="3.765862754387713" />
+      <entry key="S5" value="5.270736873719996" />
+      <entry key="S10" value="6.187151171470744" />
+      <entry key="S30" value="10.982517673400652" />
+      <entry key="S60" value="19.466805128565316" />
+      <entry key="M2" value="30.370883923736596" />
+      <entry key="M5" value="45.38687088976516" />
+      <entry key="M10" value="67.7508579854226" />
+      <entry key="M15" value="95.10291730051037" />
+      <entry key="M30" value="167.79686251845217" />
+      <entry key="H1" value="255.5659769620748" />
+      <entry key="H2" value="341.5301335498193" />
+      <entry key="H4" value="412.7334749561195" />
+      <entry key="D1" value="502.0959045024344" />
+      <entry key="W1" value="521.600315178803" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="3.9560520453157306E-141" />
+      <entry key="S10" value="6.290576106673407E-71" />
+      <entry key="S30" value="4.189402655546475E-24" />
+      <entry key="S60" value="2.567105084036044E-12" />
+      <entry key="M2" value="2.572241359697245E-6" />
+      <entry key="M5" value="0.012487695322592078" />
+      <entry key="M10" value="0.2220578279343233" />
+      <entry key="M15" value="0.5940427680599675" />
+      <entry key="M30" value="1.8020675559207457" />
+      <entry key="H1" value="3.947192226630189" />
+      <entry key="H2" value="6.731877609681799" />
+      <entry key="H4" value="9.207644658856376" />
+      <entry key="D1" value="12.24725417087527" />
+      <entry key="W1" value="12.88902715922433" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0053965561888818" />
+      <entry key="MS500" value="1.7175675965227373" />
+      <entry key="S2" value="3.7278198344646465" />
+      <entry key="S5" value="5.249109311563437" />
+      <entry key="S10" value="6.1748746844135125" />
+      <entry key="S30" value="10.976853365748363" />
+      <entry key="S60" value="19.462321001812768" />
+      <entry key="M2" value="30.36715677773755" />
+      <entry key="M5" value="45.39454452380068" />
+      <entry key="M10" value="67.96372659344236" />
+      <entry key="M15" value="95.6852397169162" />
+      <entry key="M30" value="169.58585303865348" />
+      <entry key="H1" value="259.501363885482" />
+      <entry key="H2" value="348.25281736480457" />
+      <entry key="H4" value="421.9350106205384" />
+      <entry key="D1" value="514.3418168434183" />
+      <entry key="W1" value="534.4891405958049" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Le3f15IYA6V0xwDEIaWPjAeZfd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.PDS_PROJECT.executor": "Run",
+    "Python.PDS_Week1.executor": "Run",
+    "Python.PDS_Week3 -CaseStudy 3.2.executor": "Run",
+    "Python.Predict Student Exam Scores.executor": "Run",
+    "Python.Week4.executor": "Run",
+    "Python.Week9_Exercise.executor": "Run",
+    "Python.fraud_detection.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.week10.executor": "Run",
+    "Python.week2_partA_numpy.executor": "Run",
+    "Python.week2_partB_numpy.executor": "Run",
+    "Python.week3_pandas_tutorial.executor": "Run",
+    "Python.week3_part3.1.executor": "Run",
+    "Python.week4.2.executor": "Run",
+    "Python.week6.executor": "Run",
+    "Python.week7(2).executor": "Run",
+    "Python.week7.1_&_7.2.executor": "Run",
+    "Python.week7.executor": "Run",
+    "Python.week8.executor": "Run",
+    "Python.week8_part2.executor": "Run",
+    "Python.week9.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Sanjit/OneDrive - Leeds Beckett University/PDS_MAIDS2026_SANJIT_C7731093",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "aDefault"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Sanjit\OneDrive - Leeds Beckett University\PDS_MAIDS2026_SANJIT_C7731093" />
+      <recent name="C:\Users\Sanjit\OneDrive - Leeds Beckett University\PDS_MAIDS2026_SANJIT_C7731093\data" />
+      <recent name="C:\Users\c7731093\PycharmProjects\PDS_MAIDS2026_SANJIT_C7731093" />
+      <recent name="C:\Users\c7731093\PycharmProjects\PDS_MAIDS2026_SANJIT_C7731093\data" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="week7" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="PDS_MAIDS2026_SANJIT_C7731093" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\c7731093\PycharmProjects\PDS_MAIDS2026_SANJIT_C7731093\week7.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="68bc70e6-2b21-4b01-9d97-c90e121cf80a" name="Changes" comment="" />
+      <created>1793800805944</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793800805944</updated>
+      <workItem from="1793800806991" duration="5073000" />
+      <workItem from="1794403948267" duration="7143000" />
+      <workItem from="1795008793863" duration="7082000" />
+      <workItem from="1795612040742" duration="3536000" />
+      <workItem from="1796216322473" duration="5225000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$week7_2_.coverage" NAME="week7(2) Coverage Results" MODIFIED="1795011881314" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$week8.coverage" NAME="week8 Coverage Results" MODIFIED="1795011011915" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$week10.coverage" NAME="week10 Coverage Results" MODIFIED="1796220659551" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$week7.coverage" NAME="week7 Coverage Results" MODIFIED="1795614221530" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$week9.coverage" NAME="week9 Coverage Results" MODIFIED="1795614986789" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$Predict_Student_Exam_Scores.coverage" NAME="Predict Student Exam Scores Coverage Results" MODIFIED="1795015261800" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PDS_MAIDS2026_SANJIT_C7731093$main.coverage" NAME="main Coverage Results" MODIFIED="1793805541721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
