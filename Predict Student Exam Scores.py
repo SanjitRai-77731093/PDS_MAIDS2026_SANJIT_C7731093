@@ -1,12 +1,13 @@
 #Create a dataset representing study hours and exam scores.
 import pandas as pd
+import matplotlib.pyplot as plt
 data = {
 "Hours_Studied": [1,2,3,4,5,6,7,8,9,10],
 "Exam_Score": [40,42,50,55,60,65,70,75,85,90]
 }
 df = pd.DataFrame(data)
 print(df)
-import matplotlib.pyplot as plt
+
 plt.scatter(df["Hours_Studied"], df["Exam_Score"])
 plt.xlabel("Hours Studied")
 plt.ylabel("Exam Score")
