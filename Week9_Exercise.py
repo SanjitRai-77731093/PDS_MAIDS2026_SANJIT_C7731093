@@ -10,7 +10,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 # 1. Load dataset
-data = pd.read_csv("AirQualityUCI.csv", sep=";", decimal=",")
+data = pd.read_csv("data/AirQualityUCI.csv", sep=";", decimal=",")
 data = data.dropna(how="all")
 data = data.loc[:, ~data.columns.str.startswith("Unnamed")]
 
