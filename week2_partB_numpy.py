@@ -56,16 +56,3 @@ print("Count:", above_mean.size)               # could also use (scores > overal
 # Answer: the overall mean is 71.7, and 9 scores lie above it:
 # 78, 85, 88, 90 (Student 2), 90, 92, 94, 96 (Student 4) and 75 (Student 5).
 # The values appear in row order because boolean indexing scans row by row.
-
-# ---------- Task 7: Reflection ----------
-# Why is NumPy more suitable than Python lists?
-# - Vectorised operations: scores.mean(axis=1) or scores >= 40 apply to the whole
-#   array at once, with no explicit loops, so code is shorter and less error-prone.
-# - Axis-aware functions (mean, max, all) handle rows and columns directly.
-# - NumPy arrays are stored in contiguous memory with a fixed type, so they are
-#   much faster and use less memory than nested lists, which matters for large data.
-# - Boolean masking and broadcasting make filtering and normalising one-liners.
-# Which task would be hardest without NumPy?
-# - Task 5 (normalisation) or Task 2 (column averages) would be hardest: with
-#   nested lists you need nested loops, to flatten the data to find the global
-#   min/max, and to rebuild a new 2-D list, whereas NumPy does it in one line.
