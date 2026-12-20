@@ -5,7 +5,6 @@ print(a)
 print(a.dtype)
 b = np.array([1.2, 3.5, 5.1])
 print(b.dtype)
-
 #Task 2
 c = np.array([[1, 2], [3, 4]], dtype=complex)
 print(c)
