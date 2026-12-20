@@ -5,9 +5,6 @@ print(a)
 print(a.dtype)
 b = np.array([1.2, 3.5, 5.1])
 print(b.dtype)
-#Why can’t NumPy mix integers and floats freely?
-#NumPy uses one data type for all elements in an array. So, when integers and floats are mixed,
-#it converts integers into floats to keep the data consistent.
 
 #Task 2
 c = np.array([[1, 2], [3, 4]], dtype=complex)
@@ -26,20 +23,7 @@ arrange = np.arange(10, 30, 5)
 print(arrange)
 linespace = np.linspace(0, 2, 9)
 print(linespace)
-
-#floating-point precision-Floating-point precision means how accurately a computer can store decimal numbers.
-
-#Computers cannot always store decimal numbers exactly, so small rounding errors can occur.
-#eg
-print(0.1 + 0.2)
-
-#why linspace is safer- np.linspace() is safer because it generates a specific number of evenly spaced values between a starting point and an ending point.
-
-#It avoids unexpected results from floating-point steps when using np.arange().
-#eg
-arr = np.linspace(0, 1, 5)
-print(arr)
-
+#mini exercise
 from numpy import pi
 x = np.linspace(0, 2 * pi, 100)
 y = np.sin(x)
@@ -58,9 +42,6 @@ print(sub)
 print(mul)
 print(res)
 
-#Why does * NOT mean matrix multiplication?
-#In NumPy, * means element-wise multiplication, not matrix multiplication.
-#It multiplies each corresponding element of two arrays.
 m = np.array([[1, 2],
               [3, 4]])
 
@@ -149,3 +130,11 @@ mask = sensor > overall_mean  # boolean array, True where reading > mean
 print("4. Overall mean:", round(overall_mean, 3))
 print("   Mask:\n", mask)
 print("   Readings above mean:", sensor[mask])
+
+# ---------- Challenge ----------
+data = np.random.randint(0, 100, size=(10, 5))
+col_means = data.mean(axis=0)     # one mean per column
+centred = data - col_means        # broadcasting subtracts each column's mean
+print(centred.mean(axis=0).round(10))   # ~0 for every column
+high = centred[centred > data.std(axis=0)]
+print(high)
